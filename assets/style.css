@@ -1,0 +1,15 @@
+:root { --bg: #1b1f3b; --panel: #262b55; --line: #3d4590; --text: #eef0ff; --sub: #a9aee0; --gold: #ffb347; --lemon: #ffe066; }
+@font-face { font-family: "ShaburingLogo"; src: url("shaburing-logo.woff2") format("woff2"); font-display: swap; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+a { color: var(--lemon); }
+.logo { font-family: "ShaburingLogo", system-ui, sans-serif; font-size: clamp(34px, 9vw, 56px); letter-spacing: 0.02em; margin: 24px 0 8px; color: #e9ecff; }
+.logo .s1 { color: var(--gold); } .logo .s2 { color: var(--lemon); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; margin: 18px 0; }
+h1 { font-size: 26px; margin: 8px 0 4px; } h2 { font-size: 19px; margin: 28px 0 6px; color: var(--lemon); }
+.sub { color: var(--sub); font-size: 14px; }
+.lang { float: right; font-size: 14px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; } td, th { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+pre { white-space: pre-wrap; font-size: 12px; color: var(--sub); background: #20244a; padding: 12px; border-radius: 10px; }
+footer { color: var(--sub); font-size: 13px; margin-top: 40px; }
