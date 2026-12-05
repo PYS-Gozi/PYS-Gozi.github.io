@@ -14,3 +14,39 @@ table { border-collapse: collapse; width: 100%; font-size: 15px; } td, th { bord
 pre { white-space: pre-wrap; font-size: 12px; color: var(--sub); background: #20244a; padding: 12px; border-radius: 10px; }
 footer { color: var(--sub); font-size: 13px; margin-top: 40px; }
 .en { display: block; color: var(--sub); font-size: 0.86em; margin-top: 4px; }
+
+/* ── 문서 페이지(개인정보 처리방침 등) 정렬 틀: <body class="doc"> ──
+   세로 줄 3개에 맞춤: ① 바깥 선(제목·카드·번호) ② 점(•) ③ 본문 글자.
+   양쪽 맞춤은 한국어 낱말 사이가 크게 벌어져서 쓰지 않음 (왼쪽 맞춤 + 줄 끝 고르게 text-wrap: pretty). */
+.doc { --gutter: 44px; --mark: 16px; }
+.doc main { max-width: 680px; padding: 28px 20px 56px; }
+.doc p, .doc li, .doc dd { text-wrap: pretty; }
+.doc-head .logo { display: inline-block; font-size: 28px; margin: 0 0 18px; text-decoration: none; }
+.doc h1 { font-size: 24px; line-height: 1.35; margin: 0 0 12px; }
+.doc-meta { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; color: var(--sub); padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.doc-lead { color: var(--sub); font-size: 15px; margin: 18px 0 0; }
+.doc-summary { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; margin: 22px 0 8px; padding: 18px 20px 18px calc(var(--gutter) - 1px); }
+.doc-summary h2 { font-size: 15px; color: var(--lemon); margin: 0 0 8px; letter-spacing: 0.02em; }
+.doc-list { list-style: none; margin: 0 0 12px; padding: 0; }
+.doc-list:last-child { margin-bottom: 0; }
+.doc-list li { position: relative; margin: 0 0 6px; }
+.doc-list li:last-child { margin-bottom: 0; }
+.doc-list li::before { content: ""; position: absolute; left: calc(-1 * var(--mark)); top: 0.78em; width: 5px; height: 5px; border-radius: 50%; background: var(--lemon); }
+.doc-sec { display: grid; grid-template-columns: var(--gutter) minmax(0, 1fr); align-items: first baseline; padding: 22px 0; border-top: 1px solid var(--line); }
+.doc-summary + .doc-sec { border-top: 0; }
+.doc-num { font-size: 15px; font-weight: 700; color: var(--lemon); font-variant-numeric: tabular-nums; }
+.doc-sec h2 { font-size: 18px; line-height: 1.45; color: var(--text); margin: 0 0 10px; }
+.doc-sec p { margin: 0 0 12px; }
+.doc-sec p:last-child { margin-bottom: 0; }
+.doc-links { list-style: none; margin: 0; padding: 0; }
+.doc-links li { margin: 0 0 4px; }
+.doc-rows { margin: 0; }
+.doc-row { padding: 12px 0; border-top: 1px solid rgba(61, 69, 144, 0.6); }
+.doc-row:first-child { padding-top: 0; border-top: 0; }
+.doc-row:last-child { padding-bottom: 0; }
+.doc-row-title { font-weight: 700; margin: 0 0 4px; }
+.doc-row-title span { font-weight: 400; color: var(--sub); }
+.doc-row dl { display: grid; grid-template-columns: 3.2em minmax(0, 1fr); column-gap: 8px; row-gap: 2px; margin: 0; font-size: 15px; }
+.doc-row dt { color: var(--sub); }
+.doc-row dd { margin: 0; }
+.doc footer { display: flex; justify-content: space-between; margin-top: 8px; padding-top: 18px; border-top: 1px solid var(--line); }
