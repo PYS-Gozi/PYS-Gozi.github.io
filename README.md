@@ -8,7 +8,7 @@ GitHub Pages로 https://pys-gozi.github.io 에 공개되는 정적 페이지 (Cl
 | `fruit-stroll/privacy.html` · `privacy-en.html` | Fruit Stroll 개인정보 처리방침 (한국어·영어). 게임 설정 '개인정보 처리방침'과 Play Console에 넣는 주소 |
 | `licenses.html` | 오픈소스 라이선스 (게임 설정 '만든 사람들' → '오픈소스 라이선스') |
 | `assets/` | 공통 스타일, 로고 글꼴(Fredoka, SIL OFL — `OFL-Fredoka.txt`) |
-| `app-ads.txt` | (나중에) AdMob 계정이 생기면 맨 위에 추가 |
+| `app-ads.txt` | AdMob 광고 판매자 확인 (게시자 번호 pub-9201043280690887, Fruit Stroll·스도쿠 같은 계정). Play Console의 '개발자 웹사이트'를 https://pys-gozi.github.io 로 해야 AdMob이 찾음. 맨 위(루트)에 있어야 함 |
 
 새 게임이 생기면 `게임이름/privacy.html`을 같은 모양으로 추가하고 `index.html`에 카드 하나를 더함.
 게임의 광고·결제·수집 정보가 바뀌면 처리방침도 같이 고치고 시행일을 바꿀 것.
