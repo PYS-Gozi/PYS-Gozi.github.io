@@ -11,6 +11,7 @@ h1 { font-size: 26px; margin: 8px 0 4px; } h2 { font-size: 19px; margin: 28px 0 
 .sub { color: var(--sub); font-size: 14px; }
 .lang { float: right; font-size: 14px; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; } td, th { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+td:nth-child(2), th:nth-child(2) { overflow-wrap: normal; } /* 라이선스 이름은 글자 중간에서 끊지 않기 */
 pre { white-space: pre-wrap; font-size: 12px; color: var(--sub); background: #20244a; padding: 12px; border-radius: 10px; }
 footer { color: var(--sub); font-size: 13px; margin-top: 40px; }
 .en { display: block; color: var(--sub); font-size: 0.86em; margin-top: 4px; }
